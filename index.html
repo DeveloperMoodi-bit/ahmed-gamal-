@@ -14,7 +14,7 @@
     .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
     .logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#56d6b2,#43a7df);display:grid;place-items:center;color:#071522;font-size:22px}
     .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 11px;border-radius:30px}
-    .hero{padding:48px 0 30px}
+    .hero{padding:48px 0 30px;display:flex;align-items:center;gap:36px;flex-wrap:wrap}.hero-photo{width:205px;height:205px;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;border-radius:50%;border:3px solid var(--accent);box-shadow:0 18px 45px rgba(86,214,178,.28);flex:0 0 auto}.hero-text{flex:1 1 420px;min-width:260px}.hero-name{font-size:20px;font-weight:800;color:#fff;margin-bottom:6px}.brand-photo{width:40px;height:40px;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;border-radius:50%;border:2px solid var(--accent)}@media(max-width:520px){.hero{flex-direction:column;text-align:center;justify-content:center}.hero-photo{width:190px;height:190px}.hero-text{min-width:0}.hero .stats{justify-content:center}.intro{margin-inline:auto}}
     .eyebrow{color:var(--accent);font-size:13px;font-weight:bold;letter-spacing:.3px}
     h1{font-size:clamp(32px,6vw,52px);line-height:1.25;margin:10px 0}
     h1 span{color:var(--accent)}
@@ -44,12 +44,12 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="brand"><div class="logo">أج</div><div>أحمد جمال</div></div>
+      <div class="brand"><img class="brand-photo" src="ahmed.jpg" alt="أحمد جمال"><div>أحمد جمال</div></div>
       <div class="tag">منصة مراجعات شخصية</div>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero"><img class="hero-photo" src="ahmed.jpg" alt="أحمد جمال"><div class="hero-text"><div class="hero-name">أحمد جمال</div>
         <div class="eyebrow">مرحبًا بك في منصتك الدراسية</div>
         <h1>مراجعاتك كلها<br><span>في مكان واحد</span></h1>
         <p class="intro">أسئلة تدريبية وملفات مذاكرة ومراجعات منظمة تساعدك تذاكر وتراجع بسهولة. اختر المادة وابدأ.</p>
@@ -58,7 +58,7 @@
           <div class="stat">📝 أسئلة تدريبية</div>
           <div class="stat">📄 ملفات للمذاكرة</div>
         </div>
-      </section>
+      </div></section>
 
       <section>
         <div class="section-head">
