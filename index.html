@@ -167,9 +167,73 @@ footer .mono{color:var(--ac)}
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ===== new features ===== */
+body.light{--bg:#f3efff;--panel:#ffffff;--panel2:#efe7ff;--tx:#251247;--mut:#5d4b8c;--line:#d9c9f7}
+body.light header{background:rgba(255,255,255,.88)}
+body.light .hero{background:linear-gradient(160deg,#ffffff,#efe7ff)}
+body.light .course:hover{box-shadow:0 20px 44px rgba(80,40,160,.18)}
+body.light #matrix{opacity:.07}
+.icon-btn{cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--tx);border-radius:10px;padding:5px 12px;font-size:15px;font-family:inherit}
+.icon-btn:hover{border-color:var(--ac);color:var(--ac)}
+nav a.portfolio{color:var(--ac);border-color:rgba(168,85,247,.55);font-weight:bold}
+.tip{margin-top:14px;text-align:center;background:var(--panel);border:1px dashed rgba(34,211,238,.55);border-radius:14px;padding:12px 16px;font-size:17px}
+.tip b{color:var(--ac2)}
+.search-box{display:flex;gap:10px;align-items:center;margin:0 0 18px;flex-wrap:wrap}
+.search-box input{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 16px;font-size:16px;font-family:inherit;outline:none}
+.search-box input:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(168,85,247,.18)}
+.search-count{color:var(--mut);font-size:14px}
+.no-results{display:none;text-align:center;color:var(--mut);padding:26px;border:1px dashed var(--line);border-radius:14px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.tool{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.tool h3{margin:0 0 6px;font-size:23px}
+.tool .sub{color:var(--mut);margin:0 0 14px;font-size:14px}
+.pomo-time{font-family:var(--mono);font-size:56px;font-weight:bold;color:var(--ac);direction:ltr;line-height:1.15;text-shadow:0 0 26px rgba(168,85,247,.35)}
+.pomo-mode{color:var(--ac2);font-weight:bold;margin-bottom:8px}
+.bar{height:10px;background:rgba(127,110,180,.18);border-radius:99px;overflow:hidden;margin:14px 0}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:99px;transition:width .4s}
+.tool-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.tool-btns button,.q-btn{cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--tx);border-radius:12px;padding:10px 20px;font-size:16px;font-weight:bold;font-family:inherit}
+.tool-btns button.main,.q-btn.main{background:var(--ac);color:#1e0533;border-color:var(--ac)}
+.tool-btns button:hover,.q-btn:hover{border-color:var(--ac)}
+.sessions{margin-top:12px;color:var(--mut);font-size:14px}
+.sessions b{color:var(--ac);font-family:var(--mono)}
+.count-days{font-size:52px;font-weight:bold;color:var(--ac2);line-height:1.2}
+.tool input[type=date]{background:var(--panel);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 14px;font-size:16px;font-family:inherit;color-scheme:dark}
+body.light .tool input[type=date]{color-scheme:light}
+.q-card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid rgba(168,85,247,.45);border-radius:18px;padding:26px}
+.q-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:14px;margin-bottom:10px}
+.q-meta b{color:var(--warn);font-family:var(--mono)}
+.q-text{font-size:21px;font-weight:bold;margin:0 0 18px}
+.q-text .en{direction:ltr;unicode-bidi:embed;font-family:var(--mono)}
+.q-opts{display:grid;gap:10px}
+.q-opt{cursor:pointer;text-align:right;background:var(--panel);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 16px;font-size:17px;font-family:inherit;transition:.15s}
+.q-opt:hover:not(:disabled){border-color:var(--ac2)}
+.q-opt.correct{border-color:#28c840;background:rgba(40,200,64,.14)}
+.q-opt.wrong{border-color:var(--bad);background:rgba(255,92,122,.14)}
+.q-opt:disabled{cursor:default;opacity:.92}
+.q-exp{display:none;margin-top:16px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.4);border-radius:12px;padding:12px 16px}
+.q-actions{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.progress-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0;border-bottom:1px dashed var(--line)}
+.progress-row:last-child{border-bottom:none}
+.progress-row .code-name{font-family:var(--mono);font-weight:bold;font-size:18px;min-width:76px;direction:ltr;text-align:right}
+.progress-row label{display:flex;align-items:center;gap:7px;cursor:pointer;color:var(--mut)}
+.progress-row input{width:19px;height:19px;accent-color:var(--ac);cursor:pointer}
+.progress-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.progress-pct{font-family:var(--mono);font-size:30px;font-weight:bold;color:var(--ac)}
+.progress-head .bar{flex:1;min-width:180px}
+.share-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+#toTop{position:fixed;bottom:22px;left:22px;z-index:9;width:50px;height:50px;border-radius:50%;border:1px solid var(--ac);background:var(--ac);color:#1e0533;font-size:22px;font-weight:bold;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;bottom:26px;right:50%;transform:translateX(50%) translateY(80px);z-index:10;background:var(--ac);color:#1e0533;font-weight:bold;border-radius:12px;padding:11px 22px;transition:.3s;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+#toast.show{transform:translateX(50%) translateY(0)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){.pomo-time{font-size:46px}.count-days{font-size:42px}.q-text{font-size:19px}}
 </style>
 </head>
 <body>
+<script>try{if(localStorage.getItem("modi_theme")==="light")document.body.classList.add("light")}catch(e){}</script>
 <canvas id="matrix" aria-hidden="true"></canvas>
 <main class="wrap">
 
@@ -180,12 +244,18 @@ footer .mono{color:var(--ac)}
   </div>
   <nav>
     <a href="#subjects">المواد</a>
+    <a href="#daily-q">🎲 سؤال اليوم</a>
+    <a href="#timer">🍅 المؤقت</a>
+    <a href="#progress">📈 تقدمي</a>
     <a href="#about">عن مودي</a>
-    <a href="#coming">قريبًا</a>
+    <a class="portfolio" href="https://developermoodi-bit.github.io/portfolio/">👤 البورتفوليو بتاعي</a>
+    <button class="icon-btn" id="themeBtn" type="button" title="الوضع الليلي / النهاري">☀️</button>
+    <button class="icon-btn" id="shareBtn" type="button" title="شارك الموقع">📤 شارك</button>
   </nav>
 </header>
 
 <div class="banner">مودي بيتمنى لكم مذاكرة ممتعة، وبالتوفيق ليكم جميعاً 📚💪</div>
+<div class="tip">💡 <b>نصيحة النهاردة:</b> <span id="dailyTip"></span></div>
 
 <section class="hero" aria-label="مقدمة">
   <div class="term-bar">
@@ -204,8 +274,8 @@ footer .mono{color:var(--ac)}
       <p class="lead">أسئلة تدريبية وملفات مذاكرة ومراجعات منظمة تساعدك تذاكر وتراجع بسهولة. اختر المادة وابدأ.</p>
       <div class="typing"><span id="typed"></span><span class="cursor"></span></div>
       <div class="chips">
-        <span class="chip">📚 مواد جاهزة: <b>2</b></span>
-        <span class="chip">📝 أسئلة تدريبية: <b>250</b></span>
+        <span class="chip">📚 مواد جاهزة: <b class="count" data-count="2">0</b></span>
+        <span class="chip">📝 أسئلة تدريبية: <b class="count" data-count="250">0</b></span>
         <span class="chip">📄 ملفات للمذاكرة: <b>PDF</b></span>
       </div>
     </div>
@@ -218,6 +288,10 @@ footer .mono{color:var(--ac)}
     <span class="cmd">$ ls ./subjects</span>
   </div>
   <p class="sec-sub">اختر المادة لعرض المراجعة والاختبار.</p>
+  <div class="search-box">
+    <input id="subjectSearch" type="search" placeholder="🔍 دوّر على مادة… جرّب EL097 أو إنجليزي أو رياضيات" aria-label="ابحث عن مادة">
+    <span class="search-count" id="searchCount"></span>
+  </div>
   <div class="grid">
 
     <article class="course">
@@ -280,6 +354,72 @@ footer .mono{color:var(--ac)}
     </article>
 
   </div>
+  <div class="no-results" id="noResults">مفيش مادة بالاسم ده 😅 جرّب كلمة تانية.</div>
+</section>
+
+
+<section id="daily-q">
+  <div class="sec-head">
+    <h2>🎲 سؤال اليوم</h2>
+    <span class="cmd">$ ./daily-question</span>
+  </div>
+  <p class="sec-sub">سؤال سريع من EL097 كل مرة — جاوب وشوف الشرح على طول، وجمّع سلسلة إجابات صح 🔥</p>
+  <div class="q-card">
+    <div class="q-meta"><span>المادة: <b>EL097</b></span><span>🔥 سلسلة الصح: <b id="qStreak">0</b></span><span>✅ صح: <b id="qScore">0</b> من <b id="qTotal">0</b></span></div>
+    <p class="q-text" id="qText"></p>
+    <div class="q-opts" id="qOpts"></div>
+    <div class="q-exp" id="qExp"></div>
+    <div class="q-actions">
+      <button class="q-btn main" id="qNext" type="button">🎲 سؤال تاني</button>
+    </div>
+  </div>
+</section>
+
+<section id="timer">
+  <div class="sec-head">
+    <h2>🍅 مؤقت المذاكرة والعد التنازلي</h2>
+    <span class="cmd">$ ./focus --pomodoro</span>
+  </div>
+  <p class="sec-sub">ذاكر 25 دقيقة تركيز، وخد 5 دقائق راحة. وحدد يوم امتحانك عشان تعرف فاضل كام يوم.</p>
+  <div class="tools">
+    <div class="tool">
+      <h3>🍅 بومودورو</h3>
+      <p class="sub">جلسات تركيز وراحة بالتناوب</p>
+      <div class="pomo-mode" id="pomoMode">وقت التركيز 💪</div>
+      <div class="pomo-time" id="pomoTime">25:00</div>
+      <div class="bar"><i id="pomoBar"></i></div>
+      <div class="tool-btns">
+        <button class="main" id="pomoStart" type="button">▶ ابدأ</button>
+        <button id="pomoReset" type="button">↺ من الأول</button>
+        <button id="pomoSkip" type="button">⏭ تخطي</button>
+      </div>
+      <div class="sessions">جلسات تركيز خلصتها: <b id="pomoSessions">0</b> 🍅</div>
+    </div>
+    <div class="tool">
+      <h3>⏳ العد التنازلي للامتحان</h3>
+      <p class="sub">اختار تاريخ امتحانك وهنحسب لك الأيام اللي فاضلة</p>
+      <div class="count-days" id="countDays">؟</div>
+      <p class="sub" id="countText">لسه ما حددتش يوم الامتحان</p>
+      <input type="date" id="examDate" aria-label="تاريخ الامتحان">
+      <div class="sessions">التاريخ بيتحفظ على جهازك تلقائيًا 💾</div>
+    </div>
+  </div>
+</section>
+
+<section id="progress">
+  <div class="sec-head">
+    <h2>📈 تقدمي في المذاكرة</h2>
+    <span class="cmd">$ git status --my-progress</span>
+  </div>
+  <p class="sec-sub">علّم على اللي خلصته في كل مادة، وتقدمك بيتحفظ على جهازك.</p>
+  <div class="panel">
+    <div class="progress-head">
+      <span class="progress-pct" id="progressPct">0%</span>
+      <div class="bar"><i id="progressBar"></i></div>
+      <span id="progressMsg">يلا نبدأ 💪</span>
+    </div>
+    <div id="progressRows"></div>
+  </div>
 </section>
 
 <section id="about">
@@ -319,10 +459,17 @@ footer .mono{color:var(--ac)}
 <footer>
   <div class="mono">&lt;/&gt; built by Modi</div>
   <div style="font-size:19px;font-weight:bold;color:var(--tx);margin-bottom:8px">ذاكروا كويس وشدّوا حيلكم، وربنا يكرمنا جميعاً 🤲💪</div>
+  <div class="share-row">
+    <button class="icon-btn" id="shareBtn2" type="button">📤 شارك الموقع مع صحابك</button>
+    <button class="icon-btn" id="copyBtn" type="button">🔗 انسخ رابط الموقع</button>
+    <a class="icon-btn" style="text-decoration:none" href="https://developermoodi-bit.github.io/portfolio/">👤 البورتفوليو بتاعي</a>
+  </div>
   <div>مراجعات أحمد جمال © <span id="year">2026</span> — مودي بيتمنى لكم مذاكرة ممتعة، وبالتوفيق ليكم جميعاً 📚💪</div>
 </footer>
 
 </main>
+<button id="toTop" type="button" title="ارجع لفوق">↑</button>
+<div id="toast" role="status"></div>
 <script>
 // typing effect
 (function(){
@@ -369,6 +516,241 @@ footer .mono{color:var(--ac)}
   }, 66);
 })();
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ===== new features =====
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2400);}
+// theme toggle
+(function(){
+  var btn=document.getElementById("themeBtn");
+  function sync(){btn.textContent=document.body.classList.contains("light")?"🌙":"☀️";}
+  sync();
+  btn.addEventListener("click",function(){
+    document.body.classList.toggle("light");
+    try{localStorage.setItem("modi_theme",document.body.classList.contains("light")?"light":"dark");}catch(e){}
+    sync();
+  });
+})();
+// share / copy
+(function(){
+  var url="https://developermoodi-bit.github.io/modi/";
+  function share(){
+    if(navigator.share){navigator.share({title:"مراجعات أحمد جمال",text:"ملخصات واختبارات تفاعلية — مراجعات أحمد جمال 📚",url:url}).catch(function(){});}
+    else copy();
+  }
+  function copy(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast("اتنسخ الرابط ✅ ابعته لصحابك");},function(){toast(url);});
+    } else toast(url);
+  }
+  document.getElementById("shareBtn").addEventListener("click",share);
+  document.getElementById("shareBtn2").addEventListener("click",share);
+  document.getElementById("copyBtn").addEventListener("click",copy);
+})();
+// daily tip
+(function(){
+  var tips=[
+    "ذاكر 25 دقيقة وركز، وخد 5 دقائق راحة — جرب مؤقت البومودورو اللي فوق 🍅",
+    "حل أسئلة أكتر ما تقرأ: التطبيق بيخلي المعلومة تثبت.",
+    "راجع غلطاتك في الاختبار واقرأ الشرح، الغلطة اللي فهمتها مش هتتكرر.",
+    "قسّم المادة لأجزاء صغيرة وخلّص جزء جزء، الإنجاز الصغير بيحفزك.",
+    "نام كويس قبل الامتحان، مخك بيخزن اللي ذاكرته وانت نايم 😴",
+    "اشرح اللي ذاكرته لصاحبك أو لنفسك بصوت عالي، كده بتكتشف اللي ناقصك.",
+    "ابعد الموبايل عنك وقت المذاكرة، أو حطه صامت في أوضة تانية 📵",
+    "ابدأ بالمادة الصعبة وانت لسه فايق، وسيب السهل للآخر.",
+    "اعمل ملخص بإيدك للنقط المهمة، الكتابة بتساعد على الحفظ ✍️",
+    "راجع القديم قبل ما تبدأ الجديد، التكرار المتباعد سر التفوق.",
+    "اشرب مية وكُل كويس، جسمك وقود مخك 💧",
+    "حدد هدف اليوم قبل ما تبدأ: هخلص إيه بالظبط النهاردة؟",
+    "لو تعبت خد بريك قصير وامشِ شوية، الحركة بتنشط التركيز 🚶",
+    "افتكر دايمًا: ذاكروا كويس وشدّوا حيلكم، وربنا يكرمنا جميعاً 🤲"
+  ];
+  var now=new Date(), start=new Date(now.getFullYear(),0,0);
+  var day=Math.floor((now-start)/86400000);
+  document.getElementById("dailyTip").textContent=tips[day%tips.length];
+})();
+// animated counters
+(function(){
+  var els=document.querySelectorAll(".count");
+  function run(el){
+    var target=+el.getAttribute("data-count"), t0=null;
+    function frame(ts){
+      if(!t0)t0=ts;
+      var p=Math.min((ts-t0)/1200,1);
+      el.textContent=Math.round(target*p);
+      if(p<1)requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target);}});},{threshold:.4});
+    els.forEach(function(el){io.observe(el);});
+  } else els.forEach(run);
+})();
+// subject search
+(function(){
+  var input=document.getElementById("subjectSearch"), cards=document.querySelectorAll(".course"),
+      none=document.getElementById("noResults"), count=document.getElementById("searchCount");
+  var extra={"GB102":"حاسب كمبيوتر","EL097":"انجليزي إنجليزي english لغة","AR113":"عربي لغة عربية","MT131":"رياضيات رياضة حساب","GR118":"جرافيك رسم تصميم"};
+  cards.forEach(function(c){
+    var code=(c.querySelector("h3")||{}).textContent||"";
+    c.setAttribute("data-search",(c.textContent+" "+(extra[code.trim()]||"")).toLowerCase());
+  });
+  function apply(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var ok=!q||c.getAttribute("data-search").indexOf(q)>-1;
+      c.style.display=ok?"":"none"; if(ok)shown++;
+    });
+    none.style.display=shown?"none":"block";
+    count.textContent=q?("ظهر "+shown+" من "+cards.length+" مادة"):"";
+  }
+  input.addEventListener("input",apply);
+})();
+// daily / random question
+(function(){
+  var Q=[
+    {q:"She ___ a student.",o:["is","are","am","be"],a:0,e:"مع he/she/it بنستخدم is."},
+    {q:"I ___ from Egypt.",o:["is","am","are","be"],a:1,e:"مع I دايمًا am."},
+    {q:"They ___ my friends.",o:["is","am","are","be"],a:2,e:"مع they/we/you بنستخدم are."},
+    {q:"He ___ 20 years old.",o:["have","has","is","are"],a:2,e:"العمر بالإنجليزي بـ be: He is 20 years old."},
+    {q:"What's ___ name? — My name is Ahmed.",o:["you","your","yours","you're"],a:1,e:"قبل الاسم بنستخدم صفة ملكية: your name."},
+    {q:"This is Sara. ___ is my sister.",o:["He","She","It","They"],a:1,e:"Sara بنت، فالضمير She."},
+    {q:"Ahmed has a car. ___ car is red.",o:["He","Him","His","He's"],a:2,e:"His + اسم = سيارته."},
+    {q:"I ___ to university every day.",o:["go","goes","going","gone"],a:0,e:"مع I الفعل في المضارع البسيط من غير s."},
+    {q:"She ___ English very well.",o:["speak","speaks","speaking","spoke"],a:1,e:"مع she/he/it بنزود s للفعل في المضارع البسيط."},
+    {q:"___ you like coffee?",o:["Does","Do","Is","Are"],a:1,e:"سؤال المضارع البسيط مع you بيبدأ بـ Do."},
+    {q:"He ___ like tea.",o:["don't","doesn't","isn't","not"],a:1,e:"النفي مع he بـ doesn't والفعل من غير s."},
+    {q:"There ___ a book on the table.",o:["are","is","am","be"],a:1,e:"book مفرد، فبنستخدم There is."},
+    {q:"There are ___ students in the class.",o:["much","many","a","an"],a:1,e:"students معدود جمع، فبنستخدم many."},
+    {q:"How ___ water do you drink?",o:["many","much","few","a"],a:1,e:"water غير معدود، فبنستخدم How much."},
+    {q:"I have ___ apple.",o:["a","an","the apple","some apples"],a:1,e:"apple بتبدأ بصوت متحرك، فبنستخدم an."},
+    {q:"She is ___ university student.",o:["an","a","the","—"],a:1,e:"university بتبدأ بصوت /juː/ فبنستخدم a مش an."},
+    {q:"The girl ___ the red dress is my friend.",o:["with","in","on","at"],a:1,e:"اللبس بـ in: in the red dress."},
+    {q:"My birthday is ___ May.",o:["on","at","in","of"],a:2,e:"الشهور والسنين بـ in: in May."},
+    {q:"The class starts ___ 9 o'clock.",o:["in","on","at","to"],a:2,e:"الساعة بـ at: at 9 o'clock."},
+    {q:"I study ___ the library.",o:["at","on","of","to"],a:0,e:"المكان المحدد كموقع بـ at: at the library."}
+  ];
+  var streak=0,score=0,total=0,last=-1,answered=false;
+  try{var saved=JSON.parse(localStorage.getItem("modi_q")||"{}");streak=saved.streak||0;score=saved.score||0;total=saved.total||0;}catch(e){}
+  var qText=document.getElementById("qText"),qOpts=document.getElementById("qOpts"),qExp=document.getElementById("qExp");
+  function sync(){
+    document.getElementById("qStreak").textContent=streak;
+    document.getElementById("qScore").textContent=score;
+    document.getElementById("qTotal").textContent=total;
+    try{localStorage.setItem("modi_q",JSON.stringify({streak:streak,score:score,total:total}));}catch(e){}
+  }
+  function show(){
+    var i; do{i=Math.floor(Math.random()*Q.length);}while(Q.length>1&&i===last);
+    last=i; answered=false;
+    var item=Q[i];
+    qText.innerHTML='<span class="en">'+item.q+'</span>';
+    qExp.style.display="none"; qExp.textContent="";
+    qOpts.innerHTML="";
+    item.o.forEach(function(opt,idx){
+      var b=document.createElement("button");
+      b.type="button"; b.className="q-opt"; b.textContent=["أ","ب","ج","د"][idx]+") "+opt;
+      b.addEventListener("click",function(){
+        if(answered)return; answered=true; total++;
+        var btns=qOpts.querySelectorAll(".q-opt");
+        btns[item.a].classList.add("correct");
+        if(idx===item.a){score++;streak++;qExp.innerHTML="✅ <b>صح يا بطل!</b> "+item.e;}
+        else{streak=0;b.classList.add("wrong");qExp.innerHTML="❌ <b>مش صح.</b> الإجابة الصح: <b>"+item.o[item.a]+"</b>. "+item.e;}
+        btns.forEach(function(x){x.disabled=true;});
+        qExp.style.display="block"; sync();
+      });
+      qOpts.appendChild(b);
+    });
+    sync();
+  }
+  document.getElementById("qNext").addEventListener("click",show);
+  show();
+})();
+// pomodoro
+(function(){
+  var FOCUS=25*60,BREAK=5*60,left=FOCUS,total=FOCUS,mode="focus",timer=null;
+  var sessions=0; try{sessions=+localStorage.getItem("modi_pomo")||0;}catch(e){}
+  var timeEl=document.getElementById("pomoTime"),modeEl=document.getElementById("pomoMode"),
+      bar=document.getElementById("pomoBar"),startBtn=document.getElementById("pomoStart"),
+      sessEl=document.getElementById("pomoSessions");
+  function fmt(s){var m=Math.floor(s/60),r=s%60;return (m<10?"0":"")+m+":"+(r<10?"0":"")+r;}
+  function draw(){timeEl.textContent=fmt(left);bar.style.width=((total-left)/total*100)+"%";sessEl.textContent=sessions;
+    modeEl.textContent=mode==="focus"?"وقت التركيز 💪":"وقت الراحة ☕";}
+  function beep(){try{var ctx=new (window.AudioContext||window.webkitAudioContext)(),o=ctx.createOscillator(),g=ctx.createGain();
+    o.connect(g);g.connect(ctx.destination);o.frequency.value=880;g.gain.value=.15;o.start();o.stop(ctx.currentTime+.6);}catch(e){}}
+  function switchMode(){
+    if(mode==="focus"){sessions++;try{localStorage.setItem("modi_pomo",sessions);}catch(e){}
+      mode="break";left=total=BREAK;toast("خلصت جلسة تركيز 🍅 خد راحة 5 دقائق");}
+    else{mode="focus";left=total=FOCUS;toast("الراحة خلصت، يلا نركز تاني 💪");}
+    beep();draw();
+  }
+  function tick(){left--;if(left<=0){switchMode();}draw();}
+  startBtn.addEventListener("click",function(){
+    if(timer){clearInterval(timer);timer=null;startBtn.textContent="▶ كمّل";}
+    else{timer=setInterval(tick,1000);startBtn.textContent="⏸ وقّف مؤقتًا";}
+  });
+  document.getElementById("pomoReset").addEventListener("click",function(){
+    clearInterval(timer);timer=null;mode="focus";left=total=FOCUS;startBtn.textContent="▶ ابدأ";draw();
+  });
+  document.getElementById("pomoSkip").addEventListener("click",function(){switchMode();});
+  draw();
+})();
+// exam countdown
+(function(){
+  var input=document.getElementById("examDate"),days=document.getElementById("countDays"),text=document.getElementById("countText");
+  try{input.value=localStorage.getItem("modi_exam")||"";}catch(e){}
+  function calc(){
+    if(!input.value){days.textContent="؟";text.textContent="لسه ما حددتش يوم الامتحان";return;}
+    var exam=new Date(input.value+"T00:00:00"),now=new Date();now.setHours(0,0,0,0);
+    var diff=Math.round((exam-now)/86400000);
+    if(diff>1){days.textContent=diff;text.textContent="يوم فاضل على الامتحان — شد حيلك 💪";}
+    else if(diff===1){days.textContent="1";text.textContent="بكرة الامتحان! راجع الخفيف ونام كويس 🤲";}
+    else if(diff===0){days.textContent="0";text.textContent="النهاردة الامتحان! بالتوفيق يا بطل 🤲💪";}
+    else{days.textContent="✔";text.textContent="الامتحان عدى، حدد امتحان جديد";}
+  }
+  input.addEventListener("change",function(){
+    try{localStorage.setItem("modi_exam",input.value);}catch(e){}
+    calc(); if(input.value)toast("اتحفظ تاريخ الامتحان ✅");
+  });
+  calc();
+})();
+// progress tracker
+(function(){
+  var subjects=["GB102","EL097","AR113","MT131","GR118"];
+  var state={}; try{state=JSON.parse(localStorage.getItem("modi_progress")||"{}");}catch(e){}
+  var wrap=document.getElementById("progressRows");
+  subjects.forEach(function(code){
+    var row=document.createElement("div");row.className="progress-row";
+    row.innerHTML='<span class="code-name">'+code+'</span>'+
+      '<label><input type="checkbox" data-k="'+code+'-summary"> 📄 ذاكرت الملخص</label>'+
+      '<label><input type="checkbox" data-k="'+code+'-test"> 📝 حليت الاختبار</label>';
+    wrap.appendChild(row);
+  });
+  var boxes=wrap.querySelectorAll("input[type=checkbox]");
+  function sync(){
+    var done=0;
+    boxes.forEach(function(b){b.checked=!!state[b.getAttribute("data-k")];if(b.checked)done++;});
+    var pct=Math.round(done/boxes.length*100);
+    document.getElementById("progressPct").textContent=pct+"%";
+    document.getElementById("progressBar").style.width=pct+"%";
+    document.getElementById("progressMsg").textContent=
+      pct===100?"خلصت كل حاجة يا وحش 🏆":pct>=50?"عديت النص، كمّل 💪":pct>0?"بداية حلوة، واصل 🔥":"يلا نبدأ 💪";
+    try{localStorage.setItem("modi_progress",JSON.stringify(state));}catch(e){}
+  }
+  boxes.forEach(function(b){b.addEventListener("change",function(){state[b.getAttribute("data-k")]=b.checked;sync();});});
+  sync();
+})();
+// reveal on scroll + back to top
+(function(){
+  var items=document.querySelectorAll("section,.course,.tool,.q-card");
+  if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.08});
+    items.forEach(function(el){el.classList.add("reveal");io.observe(el);});
+  }
+  var top=document.getElementById("toTop");
+  addEventListener("scroll",function(){top.classList.toggle("show",scrollY>600);},{passive:true});
+  top.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"});});
+})();
+
 </script>
 </body>
 </html>
